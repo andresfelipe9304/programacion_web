@@ -1,0 +1,101 @@
+.container{
+  width: 50%;
+  height: 100%;
+  background-color: rgb(209, 237, 51);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 0.9fr 1fr 1fr 1fr; /* 1ª col más angosta (D-left) */
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+    "dleft  a   a   a"
+    "dleft  c   d   e"
+    "f      f   f   f";
+}
+
+/* D alto a la izquierda */
+.D-left{
+  grid-area: dleft;
+  background-color: rgb(216, 141, 204);
+  color: #0a0a0a;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 12px;
+  min-height: 320px;
+}
+
+/* A arriba (ocupa 3 columnas) */
+.A{
+  grid-area: a;
+  background-color: rgb(216, 141, 204);
+  color: #0a0a0a;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 12px;
+  min-height: 110px;
+}
+
+/* C medio izquierda */
+.C{
+  grid-area: c;
+  background-color: rgb(216, 141, 204);
+  color: #0a0a0a;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 12px;
+  min-height: 120px;
+}
+
+/* D medio centro */
+.D{
+  grid-area: d;
+  background-color: rgb(216, 141, 204);
+  color: #0a0a0a;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 12px;
+  min-height: 120px;
+}
+
+/* E medio derecha */
+.E{
+  grid-area: e;
+  background-color: rgb(216, 141, 204);
+  color: #0a0a0a;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 12px;
+  min-height: 120px;
+}
+
+/* F abajo (toda la fila) */
+.F{
+  grid-area: f;
+  background-color: rgb(216, 141, 204);
+  color: #0a0a0a;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 12px;
+  min-height: 150px;
+}
