@@ -1,19 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Gulater</title>
+  <meta charset="utf-8" />
+  <title>Explorador Pokémon (PokeAPI)</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <div class="tile D-left">D</div>
-    <div class="tile A">A</div>
-    <div class="tile C">C</div>
-    <div class="tile D">D</div>
-    <div class="tile E">E</div>
-    <div class="tile F">F</div>
+  <h1>Explorador Pokémon (PokeAPI)</h1>
+
+  <div class="controles">
+    <button id="btnAnterior">Anterior</button>
+    <button id="btnCargar">Cargar</button>
+    <button id="btnSiguiente">Siguiente</button>
+    <button id="btnAleatorio">Aleatorio</button>
+    <input id="txtId" placeholder="ID (ej. 1-1025)" />
+    <button id="btnBuscar">Buscar ID</button>
   </div>
+
+  <div id="resultado"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
